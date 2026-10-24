@@ -12,24 +12,31 @@ The package installs configuration under `/etc/calamares` and the
 - `etc/calamares/branding/default/` — runtime branding and slideshow assets
 - `usr/local/bin/calamares_polkit` — privileged Calamares launcher
 
-## 2026.09.01 integration
+## 2026.11.01 integration
 
-The 2026.09.01 ArchISO package list includes:
+The 2026.11.01 ArchISO package list includes:
 
 - `calamares`
 - `mylastarch-calamares-config`
+- `mylastarch-hwtool`
 - `plasma-login-manager`
 - `sddm`
 
 The display-manager module prefers Plasma Login Manager and then tries SDDM.
 
-The following target-system scripts are supplied by the 2026.09.01 ArchISO and are
+The following target-system scripts are supplied by the 2026.11.01 ArchISO and are
 required by the Calamares shellprocess modules:
 
 - `/usr/local/bin/mylastarch-before`
 - `/usr/local/bin/mylastarch-final`
 
-Their executable permissions are defined in the 2026.09.01 `profiledef.sh`.
+Their executable permissions are defined in the 2026.11.01 `profiledef.sh`.
+
+During finalization, `/usr/local/bin/mylastarch-final` runs
+`mylastarch-hwtool --configure-installed`. The tool detects GPU,
+virtual-machine, and compatible Broadcom wireless profiles; writes a matching
+mkinitcpio module drop-in; conditionally configures Broadcom WL conflicts;
+enables detected guest services; and rebuilds the installed initramfs.
 
 ## Installation behavior
 
@@ -49,7 +56,7 @@ After changing this repository:
 3. Confirm every asset referenced by `branding.desc` and `show.qml` exists.
 4. Run `bash -n` on shell scripts.
 5. Run `git diff --check`.
-6. Build the 2026.09.01 ISO and test Calamares in both BIOS and UEFI virtual machines.
+6. Build the 2026.11.01 ISO and test Calamares in both BIOS and UEFI virtual machines.
 
 Only runtime assets should be placed in the branding directory. Editable
 artwork sources, archives, and obsolete variants should be stored elsewhere.

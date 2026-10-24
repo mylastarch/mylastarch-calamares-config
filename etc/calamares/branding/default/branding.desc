@@ -58,10 +58,10 @@ sidebar: widget
 # are visible as buttons there if the corresponding *show* keys
 # are set to "true" (they can also be overridden).
 strings:
-    productName:         MY LAST ARCH 2026.09.01
+    productName:         MY LAST ARCH 2026.11.01
     shortProductName:    MYLASTARCH
-    version:             2026.09.01
-    shortVersion:        2026.09.01
+    version:             2026.11.01
+    shortVersion:        2026.11.01
     versionedName:       MY LAST ARCH
     shortVersionedName:  MY LAST ARCH
     bootloaderEntryName: mylastarch
