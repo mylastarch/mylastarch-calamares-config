@@ -38,6 +38,10 @@ virtual-machine, and compatible Broadcom wireless profiles; writes a matching
 mkinitcpio module drop-in; conditionally configures Broadcom WL conflicts;
 enables detected guest services; and rebuilds the installed initramfs.
 
+The slideshow includes November feature cards for the MyLastArch Hardware
+Tool and the new system essentials: Firewalld, power profiles, Ark, and
+WirePlumber.
+
 ## Installation behavior
 
 The target system is unpacked from the ArchISO SquashFS. Package cleanup uses

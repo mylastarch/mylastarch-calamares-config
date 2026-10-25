@@ -266,6 +266,40 @@ Presentation
 
     }
 
+    Slide {
+
+    anchors.fill: parent
+    anchors.verticalCenterOffset: 0
+
+    Image {
+        id: fourteenth
+        source: "14-hardware-tool.svg"
+        width: parent.width; height: parent.height
+        horizontalAlignment: Image.AlignHCenter
+        verticalAlignment: Image.AlignVCenter
+        fillMode: Image.PreserveAspectFit
+        anchors.fill: parent
+        }
+
+    }
+
+    Slide {
+
+    anchors.fill: parent
+    anchors.verticalCenterOffset: 0
+
+    Image {
+        id: fifteenth
+        source: "15-system-essentials.svg"
+        width: parent.width; height: parent.height
+        horizontalAlignment: Image.AlignHCenter
+        verticalAlignment: Image.AlignVCenter
+        fillMode: Image.PreserveAspectFit
+        anchors.fill: parent
+        }
+
+    }
+
     // When this slideshow is loaded as a V1 slideshow, only
     // activatedInCalamares is set, which starts the timer (see above).
     //

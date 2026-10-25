@@ -1,0 +1,47 @@
+<svg width="1920" height="1080" viewBox="0 0 680 382" xmlns="http://www.w3.org/2000/svg">
+  <rect width="680" height="382" fill="#F8F9FC"/>
+  <rect width="680" height="4" fill="#1D9E75"/>
+  <rect width="6" height="382" fill="#1D9E75"/>
+  <g transform="translate(52,24)">
+    <path d="M34 0l28 10v20c0 19-11 32-28 40C17 62 6 49 6 30V10z" fill="#1D9E75"/>
+    <path d="M21 34l9 9 18-20" fill="none" stroke="white" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <rect x="132" y="28" width="142" height="24" rx="12" fill="#E1F5EE" stroke="#7CCFB3" stroke-width="0.75"/>
+  <text x="203" y="45" font-family="sans-serif" font-size="12" fill="#0F6E56" text-anchor="middle">November Release</text>
+  <text x="132" y="82" font-family="sans-serif" font-size="32" font-weight="700" fill="#0F6E56">System Essentials</text>
+  <text x="52" y="110" font-family="sans-serif" font-size="14" fill="#888780">New tools for security, power, archives, and dependable desktop audio.</text>
+  <line x1="52" y1="126" x2="628" y2="126" stroke="#D3D1C7" stroke-width="0.75"/>
+
+  <rect x="52" y="142" width="178" height="82" rx="8" fill="#E1F5EE" stroke="#7CCFB3" stroke-width="0.75"/>
+  <text x="72" y="166" font-family="sans-serif" font-size="14" font-weight="500" fill="#085041">Firewalld</text>
+  <text x="72" y="185" font-family="sans-serif" font-size="11" fill="#0F6E56">A configurable firewall with</text>
+  <text x="72" y="201" font-family="sans-serif" font-size="11" fill="#0F6E56">safe desktop-ready defaults.</text>
+
+  <rect x="244" y="142" width="178" height="82" rx="8" fill="#E1F5EE" stroke="#7CCFB3" stroke-width="0.75"/>
+  <text x="264" y="166" font-family="sans-serif" font-size="14" font-weight="500" fill="#085041">Power Profiles</text>
+  <text x="264" y="185" font-family="sans-serif" font-size="11" fill="#0F6E56">Switch between performance,</text>
+  <text x="264" y="201" font-family="sans-serif" font-size="11" fill="#0F6E56">balanced, and power saver.</text>
+
+  <rect x="436" y="142" width="192" height="82" rx="8" fill="#E1F5EE" stroke="#7CCFB3" stroke-width="0.75"/>
+  <text x="456" y="166" font-family="sans-serif" font-size="14" font-weight="500" fill="#085041">Ark</text>
+  <text x="456" y="185" font-family="sans-serif" font-size="11" fill="#0F6E56">Open and create common</text>
+  <text x="456" y="201" font-family="sans-serif" font-size="11" fill="#0F6E56">archive formats from Dolphin.</text>
+
+  <rect x="52" y="238" width="178" height="82" rx="8" fill="#E1F5EE" stroke="#7CCFB3" stroke-width="0.75"/>
+  <text x="72" y="262" font-family="sans-serif" font-size="14" font-weight="500" fill="#085041">WirePlumber</text>
+  <text x="72" y="281" font-family="sans-serif" font-size="11" fill="#0F6E56">Manages PipeWire audio</text>
+  <text x="72" y="297" font-family="sans-serif" font-size="11" fill="#0F6E56">devices and routing reliably.</text>
+
+  <rect x="244" y="238" width="178" height="82" rx="8" fill="#E1F5EE" stroke="#7CCFB3" stroke-width="0.75"/>
+  <text x="264" y="262" font-family="sans-serif" font-size="14" font-weight="500" fill="#085041">Plasma Integration</text>
+  <text x="264" y="281" font-family="sans-serif" font-size="11" fill="#0F6E56">Control key services through</text>
+  <text x="264" y="297" font-family="sans-serif" font-size="11" fill="#0F6E56">familiar KDE interfaces.</text>
+
+  <rect x="436" y="238" width="192" height="82" rx="8" fill="#E1F5EE" stroke="#7CCFB3" stroke-width="0.75"/>
+  <text x="456" y="262" font-family="sans-serif" font-size="14" font-weight="500" fill="#085041">Ready to Use</text>
+  <text x="456" y="281" font-family="sans-serif" font-size="11" fill="#0F6E56">Installed and integrated for</text>
+  <text x="456" y="297" font-family="sans-serif" font-size="11" fill="#0F6E56">the live and installed system.</text>
+
+  <rect x="0" y="366" width="680" height="16" fill="#1D9E75" opacity="0.12"/>
+  <text x="340" y="378" font-family="sans-serif" font-size="10" fill="#0F6E56" text-anchor="middle" letter-spacing="1">MYLASTARCH 2026.11.01  ·  SYSTEM ESSENTIALS</text>
+</svg>
