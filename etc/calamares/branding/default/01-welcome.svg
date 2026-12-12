@@ -2,14 +2,17 @@
   <rect width="680" height="382" fill="#F8F9FC"/>
   <rect x="0" y="0" width="680" height="4" fill="#1D9E75"/>
   <rect x="0" y="0" width="6" height="382" fill="#1D9E75"/>
-  <g transform="translate(52, 60)">
-    <polygon points="38,0 76,66 0,66" fill="none" stroke="#1D9E75" stroke-width="3.5" stroke-linejoin="round"/>
-    <polygon points="38,18 62,60 14,60" fill="#1D9E75" opacity="0.18"/>
+  <g transform="translate(53, 43) scale(.145)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M118 82v204c0 102 55 154 138 154s138-52 138-154V82" stroke="#17233B" stroke-width="48"/>
+    <path d="M177 286a79 79 0 0 1 158 0" fill="#FDB44B" stroke="none"/>
+    <path d="M164 287h184" stroke="#17233B" stroke-width="22"/>
+    <path d="M256 153v-38M204 178l-27-27M308 178l27-27" stroke="#F47C48" stroke-width="20"/>
+    <path d="M190 326h132" stroke="#E85D5D" stroke-width="18"/>
   </g>
-  <text x="148" y="88" font-family="sans-serif" font-size="38" font-weight="700" fill="#0F6E56" letter-spacing="-1">MyLastArch</text>
-  <text x="149" y="116" font-family="sans-serif" font-size="18" font-weight="400" fill="#888780" letter-spacing="3">2026.11.01  ·  KDE Plasma Edition</text>
+  <text x="148" y="88" font-family="sans-serif" font-size="38" font-weight="700" fill="#17233B" letter-spacing="-1">Sunis<tspan fill="#F47C48">Up</tspan>OS</text>
+  <text x="149" y="116" font-family="sans-serif" font-size="18" font-weight="400" fill="#888780" letter-spacing="3">DEVELOPMENT  ·  KDE Plasma Edition</text>
   <line x1="52" y1="138" x2="628" y2="138" stroke="#D3D1C7" stroke-width="0.75"/>
-  <text x="340" y="172" font-family="sans-serif" font-size="17" font-weight="400" fill="#444441" text-anchor="middle">Your last stop on the road to a perfect Linux desktop.</text>
+  <text x="340" y="172" font-family="sans-serif" font-size="17" font-weight="400" fill="#444441" text-anchor="middle">Rise, create, and explore with a polished Linux desktop.</text>
   <text x="340" y="196" font-family="sans-serif" font-size="14" font-weight="400" fill="#888780" text-anchor="middle">Built on Arch Linux · Powered by KDE Plasma · Ready for everyday use</text>
   <!-- Row 1 pills -->
   <g transform="translate(52, 210)">
@@ -52,5 +55,5 @@
     <text x="486" y="20" font-family="sans-serif" font-size="12" fill="#888780">Friendly</text>
   </g>
   <rect x="0" y="366" width="680" height="16" fill="#1D9E75" opacity="0.12"/>
-  <text x="340" y="378" font-family="sans-serif" font-size="10" fill="#0F6E56" text-anchor="middle" letter-spacing="1">MYLASTARCH 2026.11.01  ·  ARCH LINUX  ·  KDE PLASMA</text>
+  <text x="340" y="378" font-family="sans-serif" font-size="10" fill="#0F6E56" text-anchor="middle" letter-spacing="1">SUNISUPOS DEVELOPMENT  ·  ARCH LINUX  ·  KDE PLASMA</text>
 </svg>

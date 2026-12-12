@@ -1,6 +1,6 @@
-# MY LAST ARCH Calamares configuration
+# SunisUpOS Calamares configuration
 
-Calamares configuration and branding for the MY LAST ARCH installer.
+Calamares configuration and branding for the SunisUpOS installer.
 
 The package installs configuration under `/etc/calamares` and the
 `calamares_polkit` launcher under `/usr/local/bin`.
@@ -38,7 +38,7 @@ virtual-machine, and compatible Broadcom wireless profiles; writes a matching
 mkinitcpio module drop-in; conditionally configures Broadcom WL conflicts;
 enables detected guest services; and rebuilds the installed initramfs.
 
-The slideshow includes November feature cards for the MyLastArch Hardware
+The slideshow includes feature cards for the SunisUpOS Hardware
 Tool and the new system essentials: Firewalld, power profiles, Ark, and
 WirePlumber.
 

@@ -6,8 +6,8 @@
     <path d="M34 0l28 10v20c0 19-11 32-28 40C17 62 6 49 6 30V10z" fill="#1D9E75"/>
     <path d="M21 34l9 9 18-20" fill="none" stroke="white" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <rect x="132" y="28" width="142" height="24" rx="12" fill="#E1F5EE" stroke="#7CCFB3" stroke-width="0.75"/>
-  <text x="203" y="45" font-family="sans-serif" font-size="12" fill="#0F6E56" text-anchor="middle">November Release</text>
+  <rect x="132" y="28" width="160" height="24" rx="12" fill="#E1F5EE" stroke="#7CCFB3" stroke-width="0.75"/>
+  <text x="212" y="45" font-family="sans-serif" font-size="12" fill="#0F6E56" text-anchor="middle">Development Preview</text>
   <text x="132" y="82" font-family="sans-serif" font-size="32" font-weight="700" fill="#0F6E56">System Essentials</text>
   <text x="52" y="110" font-family="sans-serif" font-size="14" fill="#888780">New tools for security, power, archives, and dependable desktop audio.</text>
   <line x1="52" y1="126" x2="628" y2="126" stroke="#D3D1C7" stroke-width="0.75"/>
@@ -43,5 +43,5 @@
   <text x="456" y="297" font-family="sans-serif" font-size="11" fill="#0F6E56">the live and installed system.</text>
 
   <rect x="0" y="366" width="680" height="16" fill="#1D9E75" opacity="0.12"/>
-  <text x="340" y="378" font-family="sans-serif" font-size="10" fill="#0F6E56" text-anchor="middle" letter-spacing="1">MYLASTARCH 2026.11.01  ·  SYSTEM ESSENTIALS</text>
+  <text x="340" y="378" font-family="sans-serif" font-size="10" fill="#0F6E56" text-anchor="middle" letter-spacing="1">SUNISUPOS DEVELOPMENT  ·  SYSTEM ESSENTIALS</text>
 </svg>
