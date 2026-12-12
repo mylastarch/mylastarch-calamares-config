@@ -27,12 +27,12 @@ The display-manager module prefers Plasma Login Manager and then tries SDDM.
 The following target-system scripts are supplied by the 2026.11.01 ArchISO and are
 required by the Calamares shellprocess modules:
 
-- `/usr/local/bin/mylastarch-before`
-- `/usr/local/bin/mylastarch-final`
+- `/usr/local/bin/sunisupos-before`
+- `/usr/local/bin/sunisupos-final`
 
 Their executable permissions are defined in the 2026.11.01 `profiledef.sh`.
 
-During finalization, `/usr/local/bin/mylastarch-final` runs
+During finalization, `/usr/local/bin/sunisupos-final` runs
 `mylastarch-hwtool --configure-installed`. The tool detects GPU,
 virtual-machine, and compatible Broadcom wireless profiles; writes a matching
 mkinitcpio module drop-in; conditionally configures Broadcom WL conflicts;
